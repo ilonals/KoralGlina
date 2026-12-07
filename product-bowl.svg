@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#F9EFEA"/>
+  <ellipse cx="200" cy="235" rx="95" ry="13" fill="#8C584C" opacity="0.15"/>
+  <!-- Bowl -->
+  <path d="M110 135 C110 210, 150 228, 200 228 C250 228, 290 210, 290 135 Z" fill="#D98A7C"/>
+  <ellipse cx="200" cy="135" rx="90" ry="20" fill="#F7D6D0" stroke="#C47466" stroke-width="3"/>
+  <!-- Rim accent -->
+  <path d="M112 138 Q200 162 288 138" fill="none" stroke="#FFFDFB" stroke-width="3" opacity="0.7"/>
+</svg>

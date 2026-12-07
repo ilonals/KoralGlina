@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9EDE8"/>
+      <stop offset="100%" stop-color="#F2D7D5"/>
+    </linearGradient>
+    <linearGradient id="vaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D98A7C"/>
+      <stop offset="50%" stop-color="#E8A598"/>
+      <stop offset="100%" stop-color="#B86B5E"/>
+    </linearGradient>
+    <linearGradient id="plateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#EEDAD3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" rx="24" fill="url(#bgGrad)"/>
+  <!-- Decorative soft arch -->
+  <path d="M120 450 V220 A180 180 0 0 1 480 220 V450 Z" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Shadow -->
+  <ellipse cx="300" cy="425" rx="170" ry="18" fill="#8C584C" opacity="0.18"/>
+  <!-- Large Artisan Plate in back -->
+  <circle cx="355" cy="275" r="115" fill="url(#plateGrad)" stroke="#D9A79C" stroke-width="4"/>
+  <circle cx="355" cy="275" r="85" fill="none" stroke="#E5B8AE" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Speckles on plate -->
+  <circle cx="320" cy="240" r="2" fill="#8C584C" opacity="0.5"/>
+  <circle cx="390" cy="255" r="1.5" fill="#8C584C" opacity="0.5"/>
+  <circle cx="370" cy="310" r="2.2" fill="#8C584C" opacity="0.4"/>
+  <circle cx="330" cy="300" r="1.5" fill="#8C584C" opacity="0.5"/>
+  <!-- Terracotta Pitcher / Carafe -->
+  <path d="M210 155 C210 140, 260 140, 260 155 L272 225 C288 265, 295 340, 270 415 L200 415 C175 340, 182 265, 198 225 Z" fill="url(#vaseGrad)"/>
+  <!-- Handle -->
+  <path d="M262 175 C305 175, 310 255, 275 270" fill="none" stroke="#C47466" stroke-width="12" stroke-linecap="round"/>
+  <!-- Ceramic Cup in front -->
+  <path d="M315 335 L395 335 L385 415 C383 422, 327 422, 325 415 Z" fill="#F7D6D0" stroke="#D4958A" stroke-width="2"/>
+  <path d="M393 352 C418 352, 418 392, 389 392" fill="none" stroke="#D4958A" stroke-width="8" stroke-linecap="round"/>
+  <!-- Minimalist botanical sprig -->
+  <path d="M235 148 Q225 90 195 65" fill="none" stroke="#6B705C" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="212" cy="105" rx="14" ry="6" transform="rotate(-35 212 105)" fill="#848C74"/>
+  <ellipse cx="228" cy="85" rx="13" ry="5.5" transform="rotate(25 228 85)" fill="#9AA389"/>
+  <ellipse cx="195" cy="68" rx="12" ry="5" transform="rotate(-20 195 68)" fill="#6B705C"/>
+</svg>
